@@ -1,5 +1,5 @@
 # OAUTH2 Shared Component Overview
-The following image describes introduces all components involved.
+The following image introduces all components involved.
 
 ![Overview Image](https://github.com/PaloAltoNetworks/app-f-oauth2-shared/blob/master/wiki/overview_01.png)
 
