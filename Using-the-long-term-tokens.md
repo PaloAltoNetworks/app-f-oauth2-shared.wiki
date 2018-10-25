@@ -17,5 +17,5 @@ The token must be provided in any GET request to the OAUTH2 Shared Component bac
 `Authorization: Bearer <token>`
 
 The available entry points to the backend API are:
-* GET: /token -> To retrieve the Application Framework *access_token* bound to the long term token
+* GET: /token -> To retrieve the Application Framework *access_token* bound to the long term token. See the `AUTOREFRESH` Stage Variable at [Application Customization](Application-customization) to turn on the auto-refresh feature.
 * GET: /token/refresh -> To trigger the token refresh operation and get the just refreshed *access_token*
