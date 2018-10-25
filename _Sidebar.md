@@ -7,3 +7,4 @@
     - [Instance Authorization](Instance-Authorization)
     - [Main Application Page](Main-Page)
     - [Using the long term tokens](Using-the-long-term-tokens)
+    - [Application Customization](Application-customization)
