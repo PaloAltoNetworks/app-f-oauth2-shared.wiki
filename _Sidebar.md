@@ -3,3 +3,4 @@
 * [Overview](Overview)
 * [How-to-Use](How-to-Use)
     - [Portal Manifest File](Cloud-Portal-Manifest-File)
+    - [Instance Registration](Instance-Registration)
