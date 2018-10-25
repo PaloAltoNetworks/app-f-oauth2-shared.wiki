@@ -1,5 +1,6 @@
 # Main Application Page
-[mainpage_01.png]
+
+![Overview Image](https://github.com/PaloAltoNetworks/app-f-oauth2-shared/blob/master/wiki/mainpage_01.png)
 
 This minimalist reactive application is structured in two sections:
 * Application Framework provided fields / operation controls
