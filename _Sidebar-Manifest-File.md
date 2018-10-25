@@ -1,2 +1,2 @@
-[Home](/)
-[Link to Cloud](Cloud-Portal-Manifest-File)
+* [Home](/)
+* [Link to Cloud](Cloud-Portal-Manifest-File)
