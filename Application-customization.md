@@ -11,7 +11,7 @@ Some aspects of the application can be tuned with optional AWS API GW stage vari
 * `COOKIENAME` (optional / defaults to 'oauth2shared') Cookie name that will be used to keep session access token.
 
 ## The `oa2sc` JS class
-A browser based class (depends on JQuery) that implements the OAUTH2 Shared Component front end API can be is provided in the source code at [/src/static/oa2sclient.ts](https://github.com/PaloAltoNetworks/app-f-oauth2-shared/blob/master/src/static/oa2sclient.ts).
+A browser based class (depends on JQuery) that implements the OAUTH2 Shared Component front end API is provided in the source code at [/src/static/oa2sclient.ts](https://github.com/PaloAltoNetworks/app-f-oauth2-shared/blob/master/src/static/oa2sclient.ts).
 
 That class can be used in any REACT-like framework. Once instantiated (only the base URL must be provide to the factory method) it will feature:
 * a `instances` property that is an array of all the *instance_id*'s registered under the logged in user. Each entry in the array features the following properties:
