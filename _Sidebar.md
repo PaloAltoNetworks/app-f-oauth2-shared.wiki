@@ -2,4 +2,4 @@
 * [Installation](Installation)
 * [Overview](Overview)
 * [How-to-Use](How-to-Use)
-* * [Cloud Portal Manifest File](Cloud-Portal-Manifest-File)
+* * [Portal Manifest File](Cloud-Portal-Manifest-File)
