@@ -5,3 +5,4 @@
     - [Portal Manifest File](Cloud-Portal-Manifest-File)
     - [Instance Registration](Instance-Registration)
     - [Instance Authorization](Instance-Authorization)
+    - [Main Application Page](Main-Page)
