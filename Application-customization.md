@@ -28,7 +28,7 @@ That class can be used in any REACT-like framework. Once instantiated (only the 
         - `expiration`: a UNIX Time Stamp value (in seconds) with the expiration date
         - `revoked`: flag to indicate this token is held in the revocation list DB
         - `invalid`: convenience flag to indicate the expiration time is over the current moment
-* the `getOa2sc` static factory method that will return an instantiated object provide the base URL. The provided URL might carry a *create new instance* Query String that will be honored by the factory method.
+* the `getOa2sc` static factory method that will return an instantiated object provided the base URL. The provided URL might carry a *create new instance* Query String that will be honored by the factory method.
 * `addToken` method to issue a new long term token
 * `removeToken` method to delete a long term token (it will be automatically revoked if still valid)
 * `revokeToken` method to revoke a long term token
