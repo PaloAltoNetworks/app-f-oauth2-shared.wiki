@@ -19,7 +19,7 @@ This serverless application will store application credentials (*access_token*, 
 > **Alert**
 > This inline policy will prevent the CloudFormation template from deleting the stack. If you want to use the CloudFormation to revert the application deployment then remember to remove this inline policy from the IAM Role first.
 
-## API Gateway Application Portal **manifest file**
+## API Gateway and the Application Portal **manifest file**
 Deployment of applications in the Application Framework application portal is currently a manual procedure. The partner must submit a _manifest file_ describing his application to the Palo Alto Networks DevOps team. A sucessfull deployment of the application into the portal will provide back the partner with a _master secret document_ containing two critical attributes needed for the OAUTH2 process: the **client_id** and the **client_secret**.
 
 The lambda function behavior can be tuned with some variables whose values are provided as _stage variables_ in the API Gateway. The CloudFormation template will ceate a stage named **prod** and pre-populate the only mandatory _stage variables_.
